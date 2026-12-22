@@ -7,9 +7,19 @@
 </p>
 
 <p align="center">
-  <a href="https://huggingface.co/datasets/lllab/LLScenes"><img src="https://llscenes-preview-emikj9gq.dreamycrumb10.chatgpt.site/images/button-dataset.svg?v=265e918988c1" width="154" height="44" alt="Hugging Face"></a>
+  Yuheng&nbsp;Liu<sup>1,4,*</sup> &nbsp; Yuelin&nbsp;Xin<sup>1,4,*</sup> &nbsp; Baihan&nbsp;Yang<sup>2,4</sup> &nbsp; Chen&nbsp;Wang<sup>3,4</sup><br>
+  Xin&nbsp;Lin<sup>2,4</sup> &nbsp; Tiexin&nbsp;Li<sup>4</sup> &nbsp; Xinke&nbsp;Li<sup>4</sup>
+</p>
+
+<p align="center">
+  <sup>1</sup>UC&nbsp;Irvine &nbsp; <sup>2</sup>UC&nbsp;San&nbsp;Diego &nbsp; <sup>3</sup>University&nbsp;of&nbsp;Pennsylvania &nbsp; <sup>4</sup>LLLab<br>
+  <sub>* Denotes equal contribution.</sub>
+</p>
+
+<p align="center">
+  <a href="https://huggingface.co/datasets/lllab/LLScenes"><img src="https://llscenes-preview-emikj9gq.dreamycrumb10.chatgpt.site/images/button-dataset.svg?v=265e918988c1" alt="Hugging Face"></a>
   &nbsp;
-  <a href="https://lllab.org/project/llscenes"><img src="https://llscenes-preview-emikj9gq.dreamycrumb10.chatgpt.site/images/button-project.svg?v=8e94e298d362" width="162" height="44" alt="Project Website"></a>
+  <a href="https://lllab.org/project/llscenes"><img src="https://llscenes-preview-emikj9gq.dreamycrumb10.chatgpt.site/images/button-project.svg?v=8e94e298d362" alt="Project Website"></a>
 </p>
 
 <h3 align="center">Build With Us</h3>
@@ -25,9 +35,9 @@
 </p>
 
 <p align="center">
-  <a href="https://lllab.org/join"><img src="https://llscenes-preview-emikj9gq.dreamycrumb10.chatgpt.site/images/button-join.svg?v=566158388662" width="130" height="44" alt="Join Us"></a>
+  <a href="https://lllab.org/join"><img src="https://llscenes-preview-emikj9gq.dreamycrumb10.chatgpt.site/images/button-join.svg?v=566158388662" alt="Join Us"></a>
   &nbsp;
-  <a href="mailto:contact@lllab.org"><img src="https://llscenes-preview-emikj9gq.dreamycrumb10.chatgpt.site/images/button-contact.svg?v=ec6940efe545" width="130" height="44" alt="Contact Us"></a>
+  <a href="mailto:contact@lllab.org"><img src="https://llscenes-preview-emikj9gq.dreamycrumb10.chatgpt.site/images/button-contact.svg?v=ec6940efe545" alt="Contact Us"></a>
 </p>
 
 ## The dataset
