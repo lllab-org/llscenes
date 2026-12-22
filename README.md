@@ -19,6 +19,8 @@
 <p align="center">
   <a href="https://huggingface.co/datasets/lllab/LLScenes"><img src="https://llscenes-preview-emikj9gq.dreamycrumb10.chatgpt.site/images/button-dataset.svg?v=265e918988c1" alt="Hugging Face"></a>
   &nbsp;
+  <a href="https://arxiv.org/abs/2612.34577"><img src="https://llscenes-preview-emikj9gq.dreamycrumb10.chatgpt.site/images/button-arxiv.svg?v=6c853c2307ec" alt="arXiv"></a>
+  &nbsp;
   <a href="https://lllab.org/project/llscenes"><img src="https://llscenes-preview-emikj9gq.dreamycrumb10.chatgpt.site/images/button-project.svg?v=8e94e298d362" alt="Project Website"></a>
 </p>
 
