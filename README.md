@@ -96,6 +96,24 @@ Open `scene.blend` to replay the camera path before and after an edit. You can r
 
 LLScenes is released under the [LLLab Research License 1.0](LICENSE).
 
+## Citation
+
+If you use LLScenes in your research, please cite our [technical report](https://arxiv.org/abs/2612.34577).
+
+```bibtex
+@misc{liu2026llscenes,
+  title         = {{LLScenes}: A Dataset of High-Fidelity {3D} Scenes
+                   Modeled Agentically from Real-World Scans},
+  author        = {Yuheng Liu and Yuelin Xin and Baihan Yang and Chen Wang
+                   and Xin Lin and Tiexin Li and Xinke Li},
+  year          = {2026},
+  eprint        = {2612.34577},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  url           = {https://arxiv.org/abs/2612.34577}
+}
+```
+
 <p align="center">
   <a href="https://lllab.org/"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://lllab.org/favicon-dark.svg">
