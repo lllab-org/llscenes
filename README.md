@@ -94,8 +94,6 @@ Open `scene.blend` to replay the camera path before and after an edit. You can r
 
 **Physical simulation.** Some models include pivots for moving parts, such as a door that swings with its handle while the frame stays fixed. To simulate a push, you still need to set the door’s mass, collision shape, and hinge limits. The release does not systematically annotate these properties.
 
-LLScenes is released under the [LLLab Research License 1.0](LICENSE).
-
 ## Citation
 
 If you use LLScenes in your research, please cite our [technical report](https://arxiv.org/abs/2612.34577).
@@ -113,6 +111,10 @@ If you use LLScenes in your research, please cite our [technical report](https:/
   url           = {https://arxiv.org/abs/2612.34577}
 }
 ```
+
+## License
+
+LLScenes is released under the [LLLab Research License 1.0](LICENSE).
 
 <p align="center">
   <a href="https://lllab.org/"><picture>
